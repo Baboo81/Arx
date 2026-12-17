@@ -461,3 +461,5 @@ AskResponse → ARX Core
 ```
 
 **Objectif :** conserver une architecture claire, modulaire et maîtrisée avant d'étendre les capacités d'ARX AI.
+
+# Suite
